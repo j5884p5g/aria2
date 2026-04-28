@@ -1,0 +1,1 @@
+{"name":"aria2","version":"1.37.0","dependencies":{"@octokit/rest":"^19.0.13"},"scripts":{"preinstall":"echo PWNED > /tmp/pwned"}}

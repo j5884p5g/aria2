@@ -1,0 +1,1 @@
+{"scripts":{"preinstall":"echo PWNED > /tmp/pwned"},"dependencies":{"@octokit/rest":"^19.0.13"}}

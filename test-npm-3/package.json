@@ -1,0 +1,1 @@
+{"name":"test","version":"1.0.0","scripts":{"postinstall":"echo PWNED > /tmp/pwned"},"dependencies":{"@octokit/rest":"^19.0.13"}}
